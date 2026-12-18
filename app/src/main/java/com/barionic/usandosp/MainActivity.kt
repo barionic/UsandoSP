@@ -1,5 +1,6 @@
 package com.barionic.usandosp
 
+import android.content.Intent
 import android.content.SharedPreferences
 import android.os.Bundle
 import android.view.View
@@ -54,6 +55,11 @@ class MainActivity : AppCompatActivity() {
         editor.putBoolean("ligado", ligado)
         editor.apply()
 
+    }
+
+    fun btConfiguracoesOnClick(view: View) {
+        val intent = Intent(this, SettingsActivity::class.java)
+        startActivity(intent)
     }
 
 }

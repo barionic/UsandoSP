@@ -22,4 +22,10 @@
         android:text="On/Off"
         android:onClick="btOnOffClick" />
 
+    <Button
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Configurações"
+        android:onClick="btConfiguracoesOnClick" />
+
 </LinearLayout>
